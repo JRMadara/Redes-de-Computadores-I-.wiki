@@ -3,7 +3,7 @@
 
 **Disciplina: Redes de Computadores I**
 
-**Prof. Esp. Paulo Henrique Sousa Barbosa**
+**Prof. Esp.: Paulo Henrique Sousa Barbosa**
 
 **Aluno: José Almir Gomes Dos Santos Junior**
 
